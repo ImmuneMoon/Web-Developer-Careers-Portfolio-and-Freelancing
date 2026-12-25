@@ -179,23 +179,25 @@ For inspiration and honest feedback:
 | **[GitHub Pages](https://docs.github.com/en/pages/quickstart)** | A static portfolio of HTML, CSS and JavaScript | Name a repository `<username>.github.io` and your site appears at `https://<username>.github.io`. Sites can be up to 1 GB, with a soft limit of 100 GB of traffic a month. GitHub says Pages isn't for running an online business. |
 | **Firebase App Hosting, or another host** | Sites with a back end, such as Next.js | See [Connecting a Custom Domain to Firebase App Hosting](https://github.com/ImmuneMoon/Connecting-a-Custom-Domain-to-Firebase-App-Hosting) for putting a site on your own domain. |
 
+To make a GitHub Pages site, follow steps 1 to 4 of Section 3.3 below, but name the repository `<username>.github.io`, with your own GitHub username in place of `<username>`. Then, on the repository's page on github.com, click **Add file** ▸ **Upload files**, drag in your site's files (with `index.html` at the top level, not inside a folder), and click **Commit changes**. The site can take a few minutes to appear at `https://<username>.github.io` (unsure of the exact wait).
+
 A **custom domain** such as `yourname.dev` looks more professional, and you keep it if you change hosts. Domains cost a yearly fee from a registrar. GitHub Pages also supports custom domains.
 
 ### 3.3 The GitHub profile
 
 Your GitHub profile is often the second thing an employer opens.
 
-**Add a profile README.** This is a short introduction shown at the top of your profile:
+**Add a profile README.** This is a short introduction shown at the top of your profile. Open your web browser, click in the address bar at the top, type `github.com`, press **Enter**, and sign in. Then:
 
 1. On GitHub, click **+** (top right), then **New repository**.
 2. Under **Repository name**, enter **exactly your GitHub username**.
 3. Choose **Public**.
 4. Turn on **Add README**, then click **Create repository**.
-5. Click **Edit README**, write a few lines about yourself and what you're learning or building, and save.
+5. Click **Edit README**, write a few lines about yourself and what you're learning or building, and save. To save on GitHub, click **Commit changes...** at the top right, then **Commit changes** in the box that opens.
 
 GitHub only shows it if the repository is public, its name matches your username, and it has a non-empty `README.md` at the top level.
 
-**Pin your best work.** On your profile, select **Customize your pins** in the **Popular repositories** or **Pinned** section, choose up to six repositories and gists, and select **Save pins**.
+**Pin your best work.** On your profile (click your profile picture at the top right of github.com, then **Your profile**), select **Customize your pins** in the **Popular repositories** or **Pinned** section, choose up to six repositories and gists, and select **Save pins**.
 
 **Tidy each pinned repository:**
 * A clear name and a one-line description.
@@ -269,23 +271,25 @@ Two resume videos, and what they teach:
   He suggests estimating numbers when you don't have exact ones. Only use figures you can honestly defend. The video is sponsored by a web host.
 
 Tools:
-* **[FlowCV](https://flowcv.com/)** is a resume builder. Your first resume is free, with unlimited PDF downloads and 100+ templates, without watermarks. A paid Pro plan adds AI writing tools and more resume versions.
+* **[FlowCV](https://flowcv.com/)** is a resume builder. To use it, open your web browser, click in the address bar at the top, type `flowcv.com`, press **Enter**, and sign up for a free account (unsure of the button's label). Your first resume is free, with unlimited PDF downloads and 100+ templates, without watermarks. A paid Pro plan adds AI writing tools and more resume versions.
 * Matty McTech's reel "An Easy way to Create your Résumé" ([Facebook](https://www.facebook.com/reel/477193280694888)) shows the same kind of tool. You pick sections such as education, type your details, and watch the resume update in a live preview, then choose a template. FlowCV works the same way.
 * The Odin Project's "Project: Building Your Resume" lesson in [Getting Hired](https://www.theodinproject.com/paths/full-stack-javascript/courses/getting-hired).
 
 ### 4.3 Cover letters and emails
 
-Short and specific wins. Say which role you want, one or two things you've built that match it, and why that company. **[Hemingway Editor](https://hemingwayapp.com/)** helps you cut long, hard-to-read sentences: it highlights them in yellow, and very hard ones in red. A paid Plus plan adds more.
+Short and specific wins. Say which role you want, one or two things you've built that match it, and why that company. **[Hemingway Editor](https://hemingwayapp.com/)** helps you cut long, hard-to-read sentences: it highlights them in yellow, and very hard ones in red. To use it, open your web browser, type `hemingwayapp.com` in the address bar, press **Enter**, and paste your letter into the editor on the page (unsure whether it asks you to sign in first). A paid Plus plan adds more.
 
 ### 4.4 Finding postings early
 
 Applying soon after a job is posted can help, because fewer people have applied yet.
 
-**The "early applicant" LinkedIn trick.** Matty McTech's Facebook reel "Try this Job Search trick out to be one of the first to apply!" says to type this into LinkedIn's job search, with your own job title:
+**The "early applicant" LinkedIn trick.** Matty McTech's Facebook reel "Try this Job Search trick out to be one of the first to apply!" says to type this into LinkedIn's job search, with your own job title. To get there, open your web browser, click in the address bar at the top, type `linkedin.com`, press **Enter**, and sign in. Click **Jobs** at the top of the page, then click in the search box:
 
 ```
 "early applicant" AND Software Developer
 ```
+
+The quotes make LinkedIn match the exact phrase `early applicant`, and `AND`, in capitals, means a job must match both parts. Press **Enter** to search.
 
 The reel promises you'll be among the first to apply. **What it really does:**
 
@@ -306,9 +310,9 @@ Don't let speed hurt quality. A tailored application a day later beats a rushed 
 
 Offer letters and freelance contracts often need a signature. PiXimperfect shows how to make a clean digital version of your handwritten signature in [Make Your Signature Digital with Photoshop!](https://youtube.com/shorts/aCYFDPdNM50). In short:
 1. Sign a few times on white paper, then photograph or scan the best one.
-2. In Photoshop, crop it, and open the **Channels** panel. Pick the red channel, which usually has the most contrast.
-3. Use **Curves** to make the paper pure white and the ink solid.
-4. Load that channel as a selection, invert it so only the ink is selected, and fill it with a **Solid Color** layer.
+2. In Photoshop, crop it, and open the **Channels** panel (if you can't see it, open the **Window** menu at the top and choose **Channels**). Pick the red channel, which usually has the most contrast.
+3. Use **Curves** to make the paper pure white and the ink solid. Curves is under the **Image** menu ▸ **Adjustments** ▸ **Curves**.
+4. Load that channel as a selection, invert it so only the ink is selected, and fill it with a **Solid Color** layer (the **Layer** menu ▸ **New Fill Layer** ▸ **Solid Color**).
 5. Hide the original layer, and save as a PNG with a transparent background.
 
 Photoshop is paid, and many PDF readers have their own fill-and-sign tools: see [PDF and Document Tools](https://github.com/ImmuneMoon/PDF-and-Document-Tools). Keep your signature image private, and don't post it anywhere public.
